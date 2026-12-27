@@ -1,0 +1,304 @@
+{
+ "at": "2026-12-27T20:45:00Z",
+ "stories": [
+  {
+   "id": "us-cuba-military-pressure",
+   "topic": "World",
+   "tags": [
+    "Cuba",
+    "US military",
+    "Congress"
+   ],
+   "headline": "Lawmakers in both parties urge Trump not to strike Cuba without Congress",
+   "gist": "A US warship was seen off Cuba on Christmas Eve as the president weighs military action.",
+   "summary": "A US Navy ship was filmed close to Cuba’s northern coast on December 24 while American forces trained in the region and aircraft moved to Florida. President Trump has not ruled out military action and says he will decide within weeks. Democrats and several Republicans say any strike needs approval from Congress.",
+   "agreed": [
+    "The ship is the USS Hershel “Woody” Williams, and it passed about seven miles from the coast.",
+    "US forces have been running drills in the Caribbean, including near Guantanamo Bay.",
+    "Most of the objections come from Democrats, joined by some Republicans."
+   ],
+   "views": {
+    "left": "Coverage leads with the warnings to the White House: that a strike without Congress could be unconstitutional, that Cuba poses no imminent threat, and that US pressure is already hurting ordinary Cubans.",
+    "right": "Coverage leads with the Cuban government: a communist leadership described as shaky and isolated under US pressure. One opinion piece argues that ending it is a winnable goal. The Democratic objections are reported as claims.",
+    "split": "Both sides report the same ship and the same drills. They part on whose behavior is the story: the White House acting without Congress, or a Cuban government losing its grip."
+   },
+   "coverage": [
+    {
+     "outlet": "CBS News",
+     "title": "U.S. lawmakers warn Trump administration not to conduct military operation against Cuba",
+     "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+     "lean": "left"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+     "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+     "lean": "left"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba",
+     "lean": "left"
+    },
+    {
+     "outlet": "Reuters",
+     "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+     "url": "https://kfgo.com/2026/12/27/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/",
+     "lean": "center"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Dem Rep Robert Garcia claims war with Cuba would be ‘illegal, unconstitutional’",
+     "url": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
+     "lean": "right"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Cuba is not the Middle East: Inside the winnable case to end Havana’s dictatorship",
+     "url": "https://www.foxnews.com/opinion/cuba-not-iran-next-venezuela-trump-should-finish-job",
+     "lean": "right",
+     "kind": "Opinion"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-18",
+     "what": "Trump says “something very dramatic and positive” could happen in Cuba.",
+     "outlet": "Yahoo News",
+     "url": "https://ca.news.yahoo.com/trump-spends-christmas-weighing-military-235129584.html"
+    },
+    {
+     "date": "2026-12-24",
+     "what": "A cruise passenger films a US Navy ship off Cuba. Trump tells NBC News he will decide on action within weeks.",
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
+    },
+    {
+     "date": "2026-12-26",
+     "what": "A growing group of lawmakers from both parties warns against an attack. Cuba’s envoy says it does not want war but will defend itself.",
+     "outlet": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"
+    },
+    {
+     "date": "2026-12-27",
+     "what": "The Pentagon describes the activity near Cuba as training.",
+     "outlet": "ABC News",
+     "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+    }
+   ],
+   "related": [
+    {
+     "headline": "Cuba’s fuel shortages and blackouts under US oil restrictions",
+     "why": "The economic pressure behind the standoff"
+    },
+    {
+     "headline": "War powers votes in Congress during 2026",
+     "why": "The same argument over who can authorize force"
+    }
+   ],
+   "full": true,
+   "at": "2026-12-27T20:45:00Z"
+  },
+  {
+   "id": "kyiv-after-christmas-truce",
+   "topic": "World",
+   "tags": [
+    "Ukraine",
+    "Russia",
+    "Ceasefire"
+   ],
+   "headline": "Russia strikes Kyiv about an hour after a 48-hour Christmas truce ends",
+   "gist": "At least one person was killed and power, water and heat were cut to parts of the city.",
+   "summary": "Russian ballistic missiles hit Kyiv about an hour after a 48-hour Christmas ceasefire expired. At least one person was killed, about a dozen were wounded, and parts of the city lost power and water. Ukraine had asked for the truce to run on through early January, and another pause is planned for the New Year.",
+   "agreed": [
+    "Large attacks dropped sharply during the truce.",
+    "Each side accused the other of violations while it was in force.",
+    "A second truce is due to begin on December 31."
+   ],
+   "views": {
+    "left": "Coverage stresses the lost chance to extend the truce, including Zelenskyy’s request to keep it running through Orthodox Christmas in January.",
+    "right": "",
+    "split": "The outlets found so far tell this story in much the same way. No right-leaning coverage turned up in this first pass, so check for updates to widen it."
+   },
+   "coverage": [
+    {
+     "outlet": "NBC News",
+     "title": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+     "lean": "left"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Russian missile attack kills one in Ukraine after Christmas truce ends",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+     "lean": "left"
+    },
+    {
+     "outlet": "Euronews",
+     "title": "Russian missiles target Kyiv after Christmas truce ends",
+     "url": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends",
+     "lean": "center"
+    },
+    {
+     "outlet": "The Times of Israel",
+     "title": "Russian missiles strike Kyiv as Christmas truce ends",
+     "url": "https://www.timesofisrael.com/russian-missiles-strike-kyiv-as-christmas-truce-ends/",
+     "lean": "center"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "what": "A strike hits a Red Cross building in Kyiv hours before the truce starts.",
+     "outlet": "EU Insider",
+     "url": "https://www.euinsider.eu/news/russia-strikes-kyiv-christmas-truce-ends-new-year-2026"
+    },
+    {
+     "date": "2026-12-24",
+     "what": "With the truce in force, Zelenskyy asks for it to continue into January.",
+     "outlet": "NBC News",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385"
+    },
+    {
+     "date": "2026-12-26",
+     "what": "The truce expires. Zelenskyy says 11 ballistic missiles and dozens of drones follow in under an hour.",
+     "outlet": "Euronews",
+     "url": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends"
+    }
+   ],
+   "related": [
+    {
+     "headline": "Plans for a New Year ceasefire between Russia and Ukraine",
+     "why": "The next pause on the calendar"
+    },
+    {
+     "headline": "Heat and power shortages in Kyiv this winter",
+     "why": "The wider effect on the city"
+    }
+   ],
+   "full": true,
+   "at": "2026-12-27T20:45:00Z"
+  },
+  {
+   "id": "noreaster-dec-2026",
+   "topic": "US",
+   "tags": [
+    "Weather",
+    "Northeast",
+    "Travel"
+   ],
+   "headline": "Nor’easter set to hit the Northeast from Sunday night into Tuesday",
+   "gist": "Heavy rain on the coast, snow inland and strong winds are expected in a busy travel week.",
+   "summary": "A strengthening nor’easter is forecast to reach the Northeast on Sunday night and last into Tuesday. The coast should see mostly rain, flooding and strong wind, with snow inland. It arrives days after another storm disrupted holiday flights.",
+   "agreed": [
+    "Heavy rain is expected along the coast, with snow in the interior.",
+    "Travel is likely to be disrupted."
+   ],
+   "views": {
+    "left": "",
+    "right": "",
+    "split": "This one does not divide along political lines. The disagreement is between forecasters: AccuWeather says the storm could qualify as a “bomb cyclone,” while FOX Weather was reported as saying it will fall short."
+   },
+   "coverage": [
+    {
+     "outlet": "The Weather Channel",
+     "title": "East Coast nor’easter: high winds, flooding, travel impacts for 65M",
+     "url": "https://weather.com/2026/12/27/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast",
+     "lean": "center"
+    },
+    {
+     "outlet": "UPI",
+     "title": "Bomb nor’easter to unleash rain, flooding and heavy snow from North Carolina to Maine",
+     "url": "https://www.upi.com/Top_News/US/2026/12/27/bomb-noreaster-storm-weather-snow/4451798396986/",
+     "lean": "center"
+    },
+    {
+     "outlet": "USA Today",
+     "title": "Nor’easter to disrupt travel, could reach ‘bomb cyclone’ status",
+     "url": "https://www.yahoo.com/news/weather-news/articles/noreaster-disrupt-travel-could-reach-154146518.html",
+     "lean": "left"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-26",
+     "what": "Forecasters warn that a developing storm could strengthen very quickly.",
+     "outlet": "USA Today",
+     "url": "https://www.aol.com/articles/brewing-noreaster-could-intensify-explosively-214101000.html"
+    },
+    {
+     "date": "2026-12-27",
+     "what": "Alerts go out ahead of the storm’s arrival overnight.",
+     "outlet": "The Weather Channel",
+     "url": "https://weather.com/2026/12/27/sports-recreation/ski/noreaster-bomb-cyclone-winds-flooding-northeast"
+    }
+   ],
+   "related": [
+    {
+     "headline": "Christmas week storm and flight delays in the Northeast",
+     "why": "The storm just before this one"
+    }
+   ],
+   "full": true,
+   "at": "2026-12-27T20:45:00Z"
+  },
+  {
+   "id": "us-life-expectancy-record",
+   "topic": "Health",
+   "tags": [
+    "Public health",
+    "CDC"
+   ],
+   "headline": "US life expectancy reached a record 79.3 years in 2025",
+   "gist": "The CDC’s final figures show a gain of 0.3 years, with overdose deaths falling.",
+   "summary": "Americans born in 2025 can expect to live 79.3 years on average, the highest figure on record, according to final CDC data. That is 0.3 years more than in 2024. The overall death rate fell, while flu and pneumonia rose to become a leading cause of death.",
+   "agreed": [
+    "Women’s life expectancy was 81.8 years and men’s was 76.8.",
+    "Overdose deaths fell in 2025.",
+    "Flu and pneumonia entered the ten leading causes of death."
+   ],
+   "views": {
+    "left": "",
+    "right": "",
+    "split": "Outlets report the same CDC figures with little disagreement. The emphasis varies between falling overdose deaths, preventive care and the recovery since the pandemic."
+   },
+   "coverage": [
+    {
+     "outlet": "The Washington Post",
+     "title": "U.S. life expectancy surpasses 79 years, setting record",
+     "url": "https://www.washingtonpost.com/health/2026/12/18/us-life-expectancy-surpasses-79-years-setting-record/",
+     "lean": "left"
+    },
+    {
+     "outlet": "The Hill",
+     "title": "New data shows US life expectancy reached historic high in 2025: CDC",
+     "url": "https://thehill.com/policy/healthcare/6291695-cdc-us-life-expectancy-record/",
+     "lean": "center"
+    },
+    {
+     "outlet": "UPI",
+     "title": "CDC: U.S. life expectancy rises to record 79.3 years",
+     "url": "https://www.upi.com/Top_News/US/2026/12/18/life-expectancy-79-cdc/2671797620832",
+     "lean": "center"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "what": "The CDC releases its final 2025 mortality data.",
+     "outlet": "CDC",
+     "url": "https://www.cdc.gov/nchs/pressroom/releases/20261217.html"
+    }
+   ],
+   "related": [
+    {
+     "headline": "Why US overdose deaths are falling",
+     "why": "The biggest driver named in the reports"
+    }
+   ],
+   "full": true,
+   "at": "2026-12-27T20:45:00Z"
+  }
+ ]
+}
